@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Window</title>
+    <!-- DaisyUi -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <article class="">
+      <nav
+        class="flex flex-col justify-between items-center py-4 bg-[#EDF6FF] md:px-8 md:flex-row"
+      >
+        <div class="flex items-center">
+          <img class="h-12 w-12" src="./assets/games.png" alt="word" />
+          <p class="text-[2em] text-primary">
+            Wi<span class="text-cyan-600">n</span
+            ><span class="text-cyan-600">d</span>ow
+          </p>
+        </div>
+        <div class="flex gap-4 mt-4 md:mt-0">
+          <button class="btn btn-sm btn-outline">
+            <img
+              class="w-4 h-4"
+              src="./assets/fa-circle-question.png"
+              alt="faq btn"
+            />FAQ
+          </button>
+          <button onclick="location.href='savedWordList.html'" class="btn btn-sm btn-outline">
+            <img
+              class="w-4 h-4"
+              src="./assets/fa-book-open.png"
+              alt="image of an open book"
+            />My Learning
+          </button>
+          <button class="btn btn-sm btn-outline">
+            <img
+              class="w-4 h-4"
+              src="./assets/fa-arrow-right-from-bracket.png"
+              alt="faq btn"
+            />Sign Out
+          </button>
+        </div>
+      </nav>
+      <hr class="text-gray-300" />
+    </article>
+    <article
+      class="flex flex-col md:flex-row items-center gap-4 px-4 my-4 md:px-10 text-center md:text-start"
+    >
+      <div class="flex-1">
+        <p class="text-[2em]">
+          A New <span class="text-info">Window</span> To Learn
+          <span class="text-info">English</span>
+        </p>
+        <p>
+          Learning english is too easy if you have the correct guideline.
+          Welcome to WordWeavers. Your day to day partner to explore English.
+          Little consistency and out proven guideline can make you fluent in
+          English. Lots of other poeple has done that. Now it's your turn.Browse
+          for more.
+        </p>
+        <div class="mt-4">
+          <p class="my-2">
+            <input type="text" placeholder="Email" class="input" />
+          </p>
+          <p class="my-2">
+            <input type="text" placeholder="Password" class="input" />
+          </p>
+          <button class="btn btn-primary">Get Started</button>
+        </div>
+      </div>
+      <div class="flex-1 place-items-center md:place-items-end">
+        <img
+          class="w-78 h-78 md:w-3/4 md:h-150"
+          src="./assets/smiley-teacher-holding-tablet.png"
+          alt=""
+        />
+      </div>
+    </article>
+    <article class="text-center py-8 place-items-center">
+      <p class="text-[2em] my-4">
+        <span class="text-info">Let's</span> Learn Vocabulary
+      </p>
+      <div id="loadingSpinner" class="hidden">
+        <span class="loading loading-spinner text-info"></span>
+      </div>
+      <div id="lessonLabelContainer"></div>
+      <div
+        id="lesson-text-container"
+        class="place-items-center mt-8 bg-slate-100 mx-12 py-8"
+      >
+        <p id="lesson-text" class="w-3/4">
+          Hello and welcome! We're so glad you're here to build and strengthen
+          your English vocabulary with us. Select ands tart yous lesson now.<br />Currently
+          you don't have any selected lesson.
+        </p>
+      </div>
+      <div
+        id="vocabularyContainer"
+        class="hidden bg-slate-100 mt-8 p-4 md:p-8 md:w-3/4 grid grid-cols-1 md:grid-cols-3 gap-8"
+      ></div>
+    </article>
+    <article>
+      <!-- Open the modal using ID.showModal() method -->
+      <dialog
+        id="word_details_modal"
+        class="modal modal-bottom sm:modal-middle"
+      >
+        <div id="modalContainer" class="modal-box"></div>
+      </dialog>
+    </article>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

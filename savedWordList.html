@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Window</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <article>
+      <div class="mt-8 place-items-center">
+        <p class="text-[2em] font-bold text-info">My WordList</p>
+        <div id="emptyWordList" class="hidden text-center">
+          <p  class="mt-4 text-[1.5em]  text-gray-500">
+            Your WordList is Empty!
+          </p>
+          <button class="btn btn-soft btn-sm mt-1 btn-primary" onclick="location.href='index.html'">Back to Lesson</button>
+        </div>
+
+        <div
+          id="savedWordListContainer"
+          class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8 py-8"
+        ></div>
+      </div>
+    </article>
+    <!-- javascript -->
+    <script src="./wordList.js"></script>
+  </body>
+</html>
